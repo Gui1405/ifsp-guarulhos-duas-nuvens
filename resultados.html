@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resultados | Duas Nuvens</title>
+<meta name="description" content="As conclusões do projeto Duas Nuvens: quando vale a nuvem pública, quando vale a privada, quanto custa cada uma em 5 anos e a recomendação para estudantes, escolas e pequenas empresas.">
+<link rel="icon" href="assets/icone.svg">
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="marca-site" href="index.html">
+      <img src="assets/icone.svg" alt="" width="34" height="34">
+      <span><b>Duas Nuvens</b><small>Projeto de extensão, IFSP Guarulhos</small></span>
+    </a>
+    <nav aria-label="Páginas">
+      <ul class="abas">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="demanda.html">Demanda</a></li>
+        <li><a href="acoes.html">Ações</a></li>
+        <li><a href="resultados.html" aria-current="page">Resultados</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <h1>Resultados</h1>
+  <p class="sub">O que o estudo concluiu e para quem cada nuvem serve. Os números vêm do comparativo do item 7, com preços conferidos em novembro de 2026; os detalhes e as fontes estão nos <a href="acoes.html#t-docs">documentos</a>.</p>
+
+  <nav class="atalhos" aria-label="Nesta página">
+    <a href="#t-conclusoes">Conclusões</a>
+    <a href="#t-perfis">Para quem serve</a>
+    <a href="#t-lado">Lado a lado</a>
+    <a href="#t-aprendemos">O que aprendemos</a>
+    <a href="#t-glossario">Glossário</a>
+  </nav>
+
+  <section class="secao" aria-labelledby="t-conclusoes" style="margin-top:2rem">
+    <h2 id="t-conclusoes">As conclusões</h2>
+    <p class="sub">Depois de estudar as duas nuvens, foi nisso que a equipe chegou.</p>
+    <ol class="conclusoes">
+      <li><b>A nuvem pública é alugar; a privada é comprar.</b><p>A pública não pede investimento e cobra por hora, por isso vence quando o uso varia. A privada custa caro no começo (cerca de R$ 220 mil para 3 servidores no cenário do item 7) e só compensa com uso alto, constante e por anos.</p></li>
+      <li><b>Em 5 anos, sem contar pessoas, a privada sai mais barata.</b><p>No cenário de 12 máquinas virtuais ligadas o tempo todo, a privada fica em cerca de R$ 229 mil em 5 anos, contra R$ 338 mil a R$ 371 mil na pública com compromisso e R$ 464 mil a R$ 603 mil sob demanda.</p></li>
+      <li><b>O custo das pessoas decide a disputa.</b><p>Somando um quarto do tempo de um profissional, a privada vai a R$ 438 mil e perde para a pública com compromisso. Para empatar, ela pode exigir no máximo de 5 a 7 horas de trabalho por semana.</p></li>
+      <li><b>Desconto e desligar o que não usa mudam a conta da pública.</b><p>Os compromissos de 1 a 3 anos cortam de 32% a 61% do preço das máquinas. Uma máquina de laboratório ligada só no horário de aula usa cerca de um quarto das horas do mês.</p></li>
+      <li><b>Segurança e LGPD continuam com quem usa.</b><p>Na pública, o provedor cuida do prédio e do hardware, mas senhas, permissões e dados são do cliente; escolher a região de São Paulo e ler o contrato de dados são os primeiros passos. Na privada, tudo é da equipe.</p></li>
+      <li><b>Para o IFSP, a resposta realista é híbrida.</b><p>Um laboratório privado com Proxmox VE e Kubernetes para ensinar e para a carga estável, e créditos de nuvem pública para projetos e picos. Pequenas empresas, ONGs e startups começam pela pública; dados sensíveis pedem a privada.</p></li>
+    </ol>
+  </section>
+
+  <section class="secao" aria-labelledby="t-perfis">
+    <h2 id="t-perfis">Para quem serve cada uma</h2>
+    <p class="sub">A recomendação muda conforme quem pergunta.</p>
+    <ul class="perfis">
+      <li class="perfil"><span class="selo pub">Nuvem pública</span><b>Estudante ou projeto de disciplina</b><p>Nuvem pública com créditos gratuitos para estudantes. Liga para a aula, desliga depois.</p></li>
+      <li class="perfil"><span class="selo pub">Nuvem pública</span><b>Pequena empresa ou ONG começando</b><p>Nuvem pública e programas prontos (SaaS). Nada de comprar servidor antes de saber o tamanho da demanda.</p></li>
+      <li class="perfil"><span class="selo marca">Híbrida</span><b>Laboratório de ensino do IFSP</b><p>Laboratório privado com Proxmox VE para ensinar como a nuvem funciona por dentro, e nuvem pública para os projetos dos alunos.</p></li>
+      <li class="perfil"><span class="selo pri">Nuvem privada</span><b>Empresa média com carga estável e dados sensíveis</b><p>Nuvem privada ou híbrida, com equipe própria. Picos e testes podem ir para a pública.</p></li>
+    </ul>
+    <p class="nota-hibrida"><b>Híbrida:</b> o que é estável e sensível fica na nuvem privada; o que varia, é temporário ou precisa de um serviço pronto vai para a pública. As duas conversam por uma conexão segura.</p>
+  </section>
+
+  <section class="secao" aria-labelledby="t-lado">
+    <h2 id="t-lado">Lado a lado</h2>
+    <p class="sub">As duas nuvens critério por critério, com quem leva vantagem em cada um.</p>
+    <div class="tabela-rolar">
+      <table class="lado-a-lado">
+        <thead><tr><th scope="col">Critério</th><th scope="col">Nuvem pública</th><th scope="col">Nuvem privada</th><th scope="col">Vantagem</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Custo para começar</th><td>Quase zero: cria a conta e usa.</td><td>Alto: servidores, rede e nobreak comprados antes de usar.</td><td><span class="selo pub">Pública</span></td></tr>
+          <tr><th scope="row">Custo ao longo dos anos</th><td>Cresce junto com o uso. Carga grande e estável fica cara.</td><td>Quase fixo. Dilui com o tempo se o equipamento ficar ocupado.</td><td><span class="selo neutro">Depende</span></td></tr>
+          <tr><th scope="row">Previsibilidade da conta</th><td>Varia todo mês; pede alertas e acompanhamento.</td><td>Previsível depois da compra.</td><td><span class="selo pri">Privada</span></td></tr>
+          <tr><th scope="row">Escalabilidade</th><td>Cresce em minutos, em várias regiões do mundo.</td><td>Limitada ao hardware comprado; crescer leva semanas.</td><td><span class="selo pub">Pública</span></td></tr>
+          <tr><th scope="row">Tempo até a primeira máquina</th><td>Minutos.</td><td>Dias ou semanas: compra, instalação e configuração.</td><td><span class="selo pub">Pública</span></td></tr>
+          <tr><th scope="row">Controle</th><td>Limitado ao que o provedor oferece.</td><td>Total: hardware, versões, rede e local.</td><td><span class="selo pri">Privada</span></td></tr>
+          <tr><th scope="row">Segurança</th><td>Prédio e hardware de alto padrão; configuração por conta do cliente.</td><td>Tudo por conta da equipe, do cadeado da sala ao firewall.</td><td><span class="selo neutro">Depende</span></td></tr>
+          <tr><th scope="row">Dados e LGPD</th><td>Dá para escolher região no Brasil; contrato e configuração precisam de cuidado.</td><td>O dado fica onde a instituição decidir.</td><td><span class="selo pri">Privada</span></td></tr>
+          <tr><th scope="row">Equipe necessária</th><td>Menor para a infraestrutura; precisa entender de custos e configuração segura.</td><td>Maior: rede, hardware, Linux, backup e plantão.</td><td><span class="selo pub">Pública</span></td></tr>
+          <tr><th scope="row">Disponibilidade</th><td>Zonas e regiões prontas, com garantia de disponibilidade (SLA) publicada.</td><td>Depende do projeto: 3 nós, energia e rede redundantes.</td><td><span class="selo pub">Pública</span></td></tr>
+          <tr><th scope="row">Dependência de fornecedor</th><td>Serviços exclusivos prendem ao provedor.</td><td>Software livre e padrões abertos facilitam trocar.</td><td><span class="selo pri">Privada</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="sub" style="margin-top:1rem">Quer testar com os seus números? A <a href="https://duas-nuvens.vercel.app/comparativo">calculadora do comparativo</a> mostra o custo das duas ao longo dos anos.</p>
+  </section>
+
+  <section class="secao" aria-labelledby="t-aprendemos">
+    <h2 id="t-aprendemos">O que aprendemos</h2>
+    <p class="sub">Os destaques das duas frentes e do laboratório.</p>
+    <ul class="aprendizados">
+      <li><span class="selo marca">As duas</span><b>Nuvem é um jeito de usar, não um lugar</b><p>Pela definição do NIST, nuvem é ter computação sob demanda, pela rede, dividida entre muitos usuários, que cresce e encolhe rápido e é medida. Dá para ter isso num provedor ou nos seus próprios servidores.</p></li>
+      <li><span class="selo pub">Pública</span><b>Pagar pelo uso tem dois lados</b><p>Na nuvem pública você não compra servidor e paga o que liga. Mas o que fica ligado sem uso também é cobrado. Quem promete usar por anos ganha desconto.</p></li>
+      <li><span class="selo pub">Pública</span><b>Segurança é dividida</b><p>O provedor cuida do prédio, do hardware e da rede física. Senhas, permissões, dados e configuração continuam sendo de quem usa.</p></li>
+      <li><span class="selo pri">Privada</span><b>Nuvem privada é feita de camadas</b><p>Hardware, hipervisor, máquinas virtuais, contêineres e um portal de autoatendimento. Cada camada resolve um problema da anterior.</p></li>
+      <li><span class="selo pri">Privada</span><b>Três é o número mágico</b><p>Um cluster precisa de maioria (quórum) para decidir quem assume quando um servidor cai. Com dois não há desempate, por isso a alta disponibilidade começa com três. O laboratório do campus tem exatamente três servidores.</p></li>
+      <li><span class="selo pri">Privada</span><b>Software livre não é custo zero</b><p>Proxmox VE, Kubernetes e OpenStack não cobram licença. A nuvem própria cobra em equipamento, energia, suporte e, principalmente, em pessoas.</p></li>
+      <li><span class="selo marca">Laboratório</span><b>Servidor usado pede inventário antes de tudo</b><p>Os três servidores tinham configurações diferentes, inclusive memórias de modelos misturados. Abrir, contar e anotar evitou instalar o sistema na máquina errada.</p></li>
+      <li><span class="selo marca">Laboratório</span><b>A placa de gerenciamento é a porta dos fundos</b><p>Pelo iLO deu para ligar, reiniciar e ler os registros de erro do servidor pela rede, sem monitor nem teclado. Foi por ele que achamos o erro na placa de rede.</p></li>
+    </ul>
+  </section>
+
+  <section class="secao" aria-labelledby="t-glossario">
+    <h2 id="t-glossario">Glossário</h2>
+    <p class="sub">As palavras que mais aparecem no projeto, em poucas linhas.</p>
+    <dl class="glossario">
+      <div><dt>Computação em nuvem</dt><dd>Usar computadores, armazenamento e programas pela rede, sob demanda, pagando ou dividindo pelo uso, sem precisar cuidar do equipamento.</dd></div>
+      <div><dt>IaaS, PaaS e SaaS</dt><dd>Os três modelos de serviço. Na IaaS você aluga a máquina virtual; na PaaS entrega o código e o provedor roda; no SaaS usa o programa pronto, como e-mail ou planilha online.</dd></div>
+      <div><dt>Região e zona de disponibilidade</dt><dd>Região é a cidade onde o provedor tem data centers, como São Paulo. Cada região tem zonas, com energia e rede próprias: se uma cai, as outras seguem.</dd></div>
+      <div><dt>Hipervisor</dt><dd>Programa que divide um computador físico em várias máquinas virtuais e mantém cada uma isolada. O Proxmox VE é um hipervisor.</dd></div>
+      <div><dt>Máquina virtual</dt><dd>Um computador completo simulado dentro de outro, com o seu próprio sistema operacional.</dd></div>
+      <div><dt>Contêiner</dt><dd>Pacote com a aplicação e tudo de que ela precisa. Divide o sistema com os vizinhos, por isso é leve e sobe em segundos. O Kubernetes organiza muitos deles.</dd></div>
+      <div><dt>Cluster e quórum</dt><dd>Cluster é um grupo de servidores que trabalham como um só. Quórum é a maioria dos votos: só o lado com mais da metade dos servidores pode decidir.</dd></div>
+      <div><dt>TCO</dt><dd>Custo total de propriedade: tudo o que se gasta ao longo dos anos (compra, energia, pessoas e suporte), não só o preço da compra.</dd></div>
+      <div><dt>LGPD</dt><dd>Lei Geral de Proteção de Dados (Lei 13.709/2018), que regula como dados pessoais são tratados no Brasil.</dd></div>
+      <div><dt>SLA</dt><dd>Acordo de nível de serviço: a disponibilidade que o provedor promete, como 99,9% do tempo, e o que ele devolve se falhar.</dd></div>
+      <div><dt>iLO</dt><dd>Placa de gerenciamento dos servidores HP. Tem rede própria e permite ligar, desligar e diagnosticar o servidor a distância.</dd></div>
+      <div><dt>aaPanel</dt><dd>Painel gratuito para hospedar sites num servidor Linux: cria sites, bancos de dados e certificados pelo navegador.</dd></div>
+      <div><dt>Integração contínua</dt><dd>Prática em que cada mudança enviada ao repositório é integrada e publicada de forma automática ou com um clique, sem copiar arquivos à mão.</dd></div>
+    </dl>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div>
+    <p>Duas Nuvens, projeto de extensão do IFSP Campus Guarulhos, 2026.</p>
+    <p><a href="https://github.com/Gui1405/ifsp-guarulhos-duas-nuvens">Código no GitHub</a></p>
+  </div>
+</footer>
+</body>
+</html>

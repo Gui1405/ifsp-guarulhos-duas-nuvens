@@ -21,6 +21,7 @@
         <li><a href="index.html">Início</a></li>
         <li><a href="demanda.html" aria-current="page">Demanda</a></li>
         <li><a href="acoes.html">Ações</a></li>
+        <li><a href="resultados.html">Resultados</a></li>
       </ul>
     </nav>
   </div>
@@ -67,6 +68,48 @@
         <h2 style="font-size:1.3rem">A ação de extensão</h2>
         <p>Produzir e divulgar um material técnico sobre computação em nuvem, com comparativo de custos e de infraestrutura entre nuvem pública e privada e um roteiro de implantação de nuvem privada, apresentado ao demandante e disponibilizado à comunidade.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-perguntas">
+    <h2 id="t-perguntas">Perguntas que o material responde</h2>
+    <p class="sub">A demanda virou cinco perguntas. Toque em cada uma para ver a resposta curta e o documento que aprofunda.</p>
+    <div class="faq">
+      <details>
+        <summary>O que é, afinal, computação em nuvem?</summary>
+        <div class="resposta">
+          <p>É usar computação pela rede, sob demanda, com recursos divididos entre muitos usuários, que crescem e encolhem rápido e são medidos. São as cinco características da definição do NIST, a mais citada. Ela pode ser oferecida como infraestrutura (IaaS), plataforma (PaaS) ou programa pronto (SaaS).</p>
+          <p><a href="https://duas-nuvens.vercel.app/ler?doc=item-2-referencial-teorico">Item 2: referencial teórico</a></p>
+        </div>
+      </details>
+      <details>
+        <summary>Quando vale a pena adotar a nuvem?</summary>
+        <div class="resposta">
+          <p>Quando a procura varia, quando é preciso começar rápido sem comprar equipamento ou quando a equipe é pequena para cuidar de servidores. O documento traz um fluxo de decisão e cenários para estudantes, escolas e pequenas empresas.</p>
+          <p><a href="https://duas-nuvens.vercel.app/ler?doc=item-3-justificativa">Item 3: justificativa</a></p>
+        </div>
+      </details>
+      <details>
+        <summary>Qual a diferença entre a nuvem pública e a privada?</summary>
+        <div class="resposta">
+          <p>A pública é de um provedor (AWS, Google Cloud, Azure) e é alugada por hora, aberta a qualquer cliente. A privada é só de uma organização, com servidores próprios e programas como Proxmox VE, Kubernetes e OpenStack. É a diferença entre chamar um carro de aplicativo e ter carro próprio.</p>
+          <p><a href="https://duas-nuvens.vercel.app/ler?doc=item-4-nuvem-publica">Item 4: nuvem pública</a> e <a href="https://duas-nuvens.vercel.app/ler?doc=item-5-nuvem-privada">item 5: nuvem privada</a></p>
+        </div>
+      </details>
+      <details>
+        <summary>Quanto custa cada uma?</summary>
+        <div class="resposta">
+          <p>No cenário estudado, com 12 máquinas virtuais ligadas o tempo todo por 5 anos, a privada custa cerca de R$ 229 mil sem contar pessoas, contra R$ 338 mil a R$ 371 mil na pública com compromisso. Com um quarto do tempo de um profissional, a privada sobe para R$ 438 mil e a pública passa a valer mais a pena.</p>
+          <p><a href="https://duas-nuvens.vercel.app/ler?doc=item-7-comparativo">Item 7: comparativo</a> e <a href="resultados.html">os resultados</a></p>
+        </div>
+      </details>
+      <details>
+        <summary>Como montar uma nuvem privada?</summary>
+        <div class="resposta">
+          <p>Com três servidores ligados na mesma rede: instalar o Proxmox VE em cada um, juntar os três num cluster, configurar o armazenamento compartilhado, criar modelos de máquina virtual e, por cima, o Kubernetes e um portal de autoatendimento. O guia tem os comandos de cada passo e 16 critérios de aceite.</p>
+          <p><a href="https://duas-nuvens.vercel.app/ler?doc=item-6-guia-nuvem-privada">Item 6: guia da nuvem privada</a> e <a href="acoes.html#t-servidores">os servidores do laboratório</a></p>
+        </div>
+      </details>
     </div>
   </section>
 

@@ -21,6 +21,7 @@
         <li><a href="index.html">Início</a></li>
         <li><a href="demanda.html">Demanda</a></li>
         <li><a href="acoes.html" aria-current="page">Ações</a></li>
+        <li><a href="resultados.html">Resultados</a></li>
       </ul>
     </nav>
   </div>
@@ -144,8 +145,29 @@
   </section>
 
   <section class="secao" aria-labelledby="t-site">
-    <h2 id="t-site">Este site</h2>
-    <p class="texto">O código deste site fica no <a href="https://github.com/Gui1405/ifsp-guarulhos-duas-nuvens">GitHub</a> e está ligado à hospedagem do campus. Cada envio para a branch <code>main</code> pode ser puxado pela hospedagem, que atualiza o site sem copiar arquivo à mão. É a integração contínua que a disciplina pediu para praticar.</p>
+    <h2 id="t-site">Como publicamos este site</h2>
+    <p class="sub">O código fica no <a href="https://github.com/Gui1405/ifsp-guarulhos-duas-nuvens">GitHub</a> e está ligado à hospedagem do campus por integração contínua: ninguém copia arquivo à mão. Cada mudança segue o mesmo caminho.</p>
+    <ol class="fluxo">
+      <li><b>Escrever e testar</b><span>A página é editada e conferida no computador, em tamanho de tela de computador e de celular.</span></li>
+      <li><b>Enviar ao GitHub</b><span>Um <code>git push</code> manda a mudança para a branch <code>main</code> do repositório, com o histórico de quem mudou o quê.</span></li>
+      <li><b>Atualizar na hospedagem</b><span>No cPanel, o Git Version Control puxa a versão nova do GitHub para a pasta do projeto em <code>public_html</code>.</span></li>
+      <li><b>No ar</b><span>O subdomínio <code>projeto-duas-nuvens.ifhost.gru.br</code> já mostra a versão nova, com HTTPS.</span></li>
+    </ol>
+    <div class="duas" style="margin-top:1.5rem">
+      <div class="cartao">
+        <h3>O que deu errado e como resolvemos</h3>
+        <p>Ao criar o subdomínio, o cPanel colocou na pasta quatro arquivos de configuração escondidos. Com eles lá, o Git Version Control recusou o clone, porque só clona em pasta vazia.</p>
+        <p>Mandamos os quatro para a lixeira, clonamos o repositório e devolvemos três deles. O quarto, o <code>.htaccess</code>, tinha regras que passaram para o <code>.htaccess</code> do próprio repositório, e o repositório ignora os outros três.</p>
+      </div>
+      <div class="cartao">
+        <h3>Cuidados que tomamos</h3>
+        <ul>
+          <li>A hospedagem é dividida com outros projetos de extensão do campus: só mexemos na nossa pasta.</li>
+          <li>A pasta interna do Git fica bloqueada para quem acessa o site, para ninguém ler o histórico pelo navegador.</li>
+          <li>Antes de publicar as fotos dos servidores, tiramos as que mostravam etiquetas com senhas de fábrica.</li>
+        </ul>
+      </div>
+    </div>
   </section>
 
 </main>

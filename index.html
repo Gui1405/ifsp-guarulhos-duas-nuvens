@@ -21,6 +21,7 @@
         <li><a href="index.html" aria-current="page">Início</a></li>
         <li><a href="demanda.html">Demanda</a></li>
         <li><a href="acoes.html">Ações</a></li>
+        <li><a href="resultados.html">Resultados</a></li>
       </ul>
     </nav>
   </div>
@@ -58,6 +59,17 @@
     </dl>
   </section>
 
+  <section class="secao" aria-labelledby="t-resposta">
+    <h2 id="t-resposta">A resposta do projeto</h2>
+    <div class="destaque">
+      <div class="mascotes" aria-hidden="true"><span data-mascote="nuvi"></span><span data-mascote="raquel"></span></div>
+      <div>
+        <b>Para o IFSP, a resposta realista é híbrida.</b>
+        <p>Um laboratório privado com Proxmox VE e Kubernetes para ensinar como a nuvem funciona por dentro, e créditos de nuvem pública para os projetos e os picos. Pequenas empresas e ONGs começam pela pública; dados sensíveis pedem a privada. <a href="resultados.html">Ver todos os resultados</a></p>
+      </div>
+    </div>
+  </section>
+
   <section class="secao" aria-labelledby="t-grupo">
     <h2 id="t-grupo">O grupo</h2>
     <p class="sub">Cinco estudantes de Engenharia de Computação, divididos em duas frentes: a pública estudou AWS, Google Cloud e Azure; a privada estudou Proxmox VE, Kubernetes e OpenStack.</p>
@@ -75,6 +87,7 @@
     <div class="portas">
       <a class="porta" href="demanda.html"><b>A demanda</b><span>O problema que o demandante trouxe, o que ele pediu e quem se beneficia.</span></a>
       <a class="porta" href="acoes.html"><b>As ações</b><span>Os encontros semanais, os três servidores do laboratório, os documentos e os minijogos.</span></a>
+      <a class="porta" href="resultados.html"><b>Os resultados</b><span>As conclusões, para quem serve cada nuvem, a comparação critério por critério e um glossário.</span></a>
       <a class="porta" href="https://duas-nuvens.vercel.app/"><b>A plataforma Duas Nuvens</b><span>O material completo para ler, comparar e jogar, aberto para a comunidade.</span></a>
     </div>
   </section>
@@ -87,5 +100,13 @@
     <p><a href="https://github.com/Gui1405/ifsp-guarulhos-duas-nuvens">Código no GitHub</a></p>
   </div>
 </footer>
+<script src="assets/personagens/base.js"></script>
+<script src="assets/personagens/nuvi.js"></script>
+<script src="assets/personagens/raquel.js"></script>
+<script>
+  document.querySelectorAll('[data-mascote]').forEach(function (el) {
+    if (window.Personagens) el.innerHTML = window.Personagens.desenhar(el.dataset.mascote, { humor: 'feliz', tamanho: 84, decorativa: true });
+  });
+</script>
 </body>
 </html>
