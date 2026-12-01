@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>As ações | Duas Nuvens</title>
+<meta name="description" content="O que a equipe do Duas Nuvens fez: encontros semanais, o inventário e a preparação de três servidores HP ProLiant do IFSP Guarulhos, sete documentos no Overleaf e dois minijogos.">
+<link rel="icon" href="assets/icone.svg">
+<link rel="stylesheet" href="assets/estilo.css">
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo">
+  <div class="topo-dentro">
+    <a class="marca-site" href="index.html">
+      <img src="assets/icone.svg" alt="" width="34" height="34">
+      <span><b>Duas Nuvens</b><small>Projeto de extensão, IFSP Guarulhos</small></span>
+    </a>
+    <nav aria-label="Páginas">
+      <ul class="abas">
+        <li><a href="index.html">Início</a></li>
+        <li><a href="demanda.html">Demanda</a></li>
+        <li><a href="acoes.html" aria-current="page">Ações</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+
+  <h1>As ações</h1>
+  <p class="sub">Além de escrever, a equipe quis provar na prática que dá para montar uma nuvem privada no campus. Por isso o projeto tem três frentes de ação: o laboratório com os servidores do IFSP, o material técnico no Overleaf e a plataforma com os minijogos.</p>
+
+  <section class="secao" aria-labelledby="t-encontros" style="margin-top:2.2rem">
+    <h2 id="t-encontros">Encontros semanais</h2>
+    <p class="sub">A equipe se reuniu uma a duas vezes por semana no laboratório. Cada encontro seguiu a mesma rotina.</p>
+    <ol class="rotina">
+      <li><b>Relatório de cada servidor</b><span>Abrir a máquina, contar discos, memórias, fontes e ventoinhas e anotar tudo no caderno.</span></li>
+      <li><b>Ver se está bom</b><span>Ligar, acompanhar a inicialização e ler os registros de erro da placa de gerenciamento (iLO).</span></li>
+      <li><b>Fazer rodar</b><span>Instalar e configurar o Proxmox VE, a rede e o acesso remoto.</span></li>
+      <li><b>Dividir a semana</b><span>Combinar o que cada um escreve no Overleaf e o que fica para o próximo encontro.</span></li>
+    </ol>
+  </section>
+
+  <section class="secao" aria-labelledby="t-servidores">
+    <h2 id="t-servidores">Os três servidores do laboratório</h2>
+    <p class="sub">O campus cedeu três HP ProLiant DL380p Gen8, servidores de rack de 2U com discos SAS que trocam com a máquina ligada e duas fontes de 460 W cada, para uma assumir se a outra falhar. Os números abaixo vêm do inventário que fizemos à mão.</p>
+
+    <figure class="foto-larga">
+      <img src="assets/fotos/servidores-traseira.jpg" width="1280" height="720" alt="Os três servidores empilhados, vistos por trás, cada um com uma etiqueta de identificação e duas fontes de 460 W.">
+      <figcaption>Os três servidores vistos por trás, com as etiquetas que usamos para identificar cada um.</figcaption>
+    </figure>
+
+    <div class="servidores">
+      <article class="servidor" aria-labelledby="s1">
+        <div class="servidor-cabeca"><h3 id="s1">Servidor 1</h3><span class="fita">FRIO2QEDGEUCS3</span></div>
+        <dl class="specs">
+          <dt>Processadores</dt><dd>2</dd>
+          <dt>Memória</dt><dd>12 GB (8 GB + 4 GB)</dd>
+          <dt>Discos</dt><dd>3 × 300 GB e 1 × 600 GB, SAS de 10 mil rpm</dd>
+          <dt>Fontes</dt><dd>2 × 460 W</dd>
+          <dt>Ventoinhas</dt><dd>6</dd>
+        </dl>
+        <p class="estado"><b>O único com dois processadores.</b> As duas memórias são de modelos diferentes (8 GB PC3-12800R e 4 GB PC3L-10600R), o que limita a velocidade à da mais lenta.</p>
+      </article>
+      <article class="servidor" aria-labelledby="s2">
+        <div class="servidor-cabeca"><h3 id="s2">Servidor 2</h3><span class="fita">GFSAOZEACOM</span></div>
+        <dl class="specs">
+          <dt>Processadores</dt><dd>1</dd>
+          <dt>Memória</dt><dd>16 GB (2 × 8 GB)</dd>
+          <dt>Discos</dt><dd>2 × 300 GB, SAS de 10 mil rpm</dd>
+          <dt>Fontes</dt><dd>2 × 460 W</dd>
+          <dt>Ventoinhas</dt><dd>4</dd>
+        </dl>
+        <p class="estado"><b>Inventário conferido.</b> Memórias iguais e as duas fontes no lugar.</p>
+      </article>
+      <article class="servidor" aria-labelledby="s3">
+        <div class="servidor-cabeca"><h3 id="s3">Servidor 3</h3><span class="fita">LRIO5PORA1</span></div>
+        <dl class="specs">
+          <dt>Processadores</dt><dd>1 Xeon E5-2670 (8 núcleos)</dd>
+          <dt>Memória</dt><dd>32 GB (2 × 16 GB)</dd>
+          <dt>Discos</dt><dd>2 × 300 GB, SAS de 15 mil rpm</dd>
+          <dt>Fontes</dt><dd>2 × 460 W</dd>
+          <dt>Ventoinhas</dt><dd>4</dd>
+        </dl>
+        <p class="estado"><b>O que mais tem memória, por isso recebeu o Proxmox VE.</b> É nele que a nuvem privada do laboratório está sendo montada.</p>
+      </article>
+    </div>
+
+    <div class="nota-caderno">
+      <img src="assets/fotos/caderno.jpg" width="1000" height="720" alt="Página de caderno com a configuração dos três servidores escrita à mão: discos, processadores, fontes, ventoinhas e memórias de cada um.">
+      <div>
+        <h3>Tudo começou no caderno</h3>
+        <p>Antes de instalar qualquer coisa, abrimos as três máquinas e anotamos peça por peça. A primeira versão do Servidor 1 está riscada no alto da página: contamos de novo e corrigimos. Esse inventário decidiu qual servidor recebia o Proxmox VE e o que falta comprar ou trocar.</p>
+        <figure style="margin:0">
+          <img src="assets/fotos/memorias.jpg" width="720" height="360" alt="Dois pentes de memória lado a lado: um verde de 8 GB PC3-12800R e um azul de 4 GB PC3L-10600R." style="transform:none;box-shadow:none">
+          <figcaption style="font-size:.9rem;color:var(--tinta-2);margin-top:.4rem">As memórias de modelos diferentes do Servidor 1.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-processo">
+    <h2 id="t-processo">Do inventário à nuvem funcionando</h2>
+    <p class="sub">O caminho para colocar o laboratório no ar, passo a passo.</p>
+    <ol class="passos">
+      <li class="feito"><span class="marco" aria-hidden="true"></span><b>Inventário dos três servidores <span class="quando">feito</span></b><p>Configuração de cada máquina anotada e conferida, com fotos de cada peça.</p></li>
+      <li class="feito"><span class="marco" aria-hidden="true"></span><b>Proxmox VE 9 instalado no Servidor 3 <span class="quando">feito</span></b><p>O hipervisor que divide o servidor em máquinas virtuais, administrado pelo navegador.</p></li>
+      <li class="feito"><span class="marco" aria-hidden="true"></span><b>Acesso pelo iLO e firmware atualizado <span class="quando">30/11</span></b><p>Pela placa de gerenciamento (iLO) dá para ligar, desligar e ver os registros do servidor pela rede. Atualizamos o firmware dela da versão 2.55 para a 2.81.</p></li>
+      <li class="andamento"><span class="marco" aria-hidden="true"></span><b>Erro na placa de rede embutida <span class="quando">em andamento</span></b><p>Ao reiniciar, o Servidor 3 parou com um alerta de erro de hardware, e o registro do iLO aponta a placa de rede embutida. O próximo passo é reencaixar ou trocar a placa, ou instalar outra num slot livre.</p></li>
+      <li class="proximo"><span class="marco" aria-hidden="true"></span><b>aaPanel numa máquina virtual <span class="quando">próximo</span></b><p>Subir o aaPanel, um painel de hospedagem de sites, dentro de uma máquina virtual do Proxmox e publicar um site de teste. É a prova de que a nuvem privada do campus funciona de ponta a ponta.</p></li>
+    </ol>
+
+    <ul class="galeria">
+      <li><figure><img src="assets/fotos/servidores-frente.jpg" alt="Frente de dois servidores empilhados, com as baias de disco e o painel de status." loading="lazy"><figcaption>As baias de disco na frente.</figcaption></figure></li>
+      <li><figure><img src="assets/fotos/servidor-aberto.jpg" alt="Servidor aberto, mostrando a placa-mãe, os soquetes dos processadores, os slots de memória e as ventoinhas." loading="lazy"><figcaption>Um servidor aberto durante o inventário.</figcaption></figure></li>
+      <li><figure><img src="assets/fotos/fonte-460w.jpg" alt="Fonte de alimentação HP de 460 W fora do servidor, com a etiqueta de especificações." loading="lazy"><figcaption>Uma das fontes de 460 W.</figcaption></figure></li>
+      <li><figure><img src="assets/fotos/etiqueta-dl380p.jpg" alt="Tampa do servidor com o guia de peças do HP ProLiant DL380p Gen8: instalação do processador, ventoinhas e memórias." loading="lazy"><figcaption>O guia de peças na tampa do DL380p Gen8.</figcaption></figure></li>
+    </ul>
+  </section>
+
+  <section class="secao" aria-labelledby="t-docs">
+    <h2 id="t-docs">Material técnico no Overleaf</h2>
+    <p class="sub">Sete documentos em LaTeX, nas normas da ABNT. Cada um pode ser lido no navegador, baixado em PDF ou levado inteiro para o seu Overleaf.</p>
+    <ul class="docs">
+      <li class="doc"><span class="n">1</span><b>Kickoff do projeto</b><span>Escopo, papéis do Scrum, divisão das frentes e o modelo ABNT.</span><span class="links"><a href="https://duas-nuvens.vercel.app/ler?doc=item-1-kickoff">Ler</a><a href="https://duas-nuvens.vercel.app/documentos/item-1-kickoff.pdf">PDF</a><a href="https://duas-nuvens.vercel.app/documentos/item-1-kickoff-overleaf.zip">Overleaf (.zip)</a></span></li>
+      <li class="doc"><span class="n">2</span><b>Referencial teórico</b><span>Conceitos, IaaS, PaaS e SaaS, modelos e evolução histórica.</span><span class="links"><a href="https://duas-nuvens.vercel.app/ler?doc=item-2-referencial-teorico">Ler</a><a href="https://duas-nuvens.vercel.app/documentos/item-2-referencial-teorico.pdf">PDF</a><a href="https://duas-nuvens.vercel.app/documentos/item-2-referencial-teorico-overleaf.zip">Overleaf (.zip)</a></span></li>
+      <li class="doc"><span class="n">3</span><b>Justificativa</b><span>Por que e quando adotar a nuvem, com um fluxo de decisão.</span><span class="links"><a href="https://duas-nuvens.vercel.app/ler?doc=item-3-justificativa">Ler</a><a href="https://duas-nuvens.vercel.app/documentos/item-3-justificativa.pdf">PDF</a><a href="https://duas-nuvens.vercel.app/documentos/item-3-justificativa-overleaf.zip">Overleaf (.zip)</a></span></li>
+      <li class="doc"><span class="n">4</span><b>Nuvem pública</b><span>AWS, Google Cloud e Azure: regiões, serviços e preços.</span><span class="links"><a href="https://duas-nuvens.vercel.app/ler?doc=item-4-nuvem-publica">Ler</a><a href="https://duas-nuvens.vercel.app/documentos/item-4-nuvem-publica.pdf">PDF</a><a href="https://duas-nuvens.vercel.app/documentos/item-4-nuvem-publica-overleaf.zip">Overleaf (.zip)</a></span></li>
+      <li class="doc"><span class="n">5</span><b>Nuvem privada</b><span>OpenStack, Kubernetes e Proxmox VE: arquitetura, hardware e custo.</span><span class="links"><a href="https://duas-nuvens.vercel.app/ler?doc=item-5-nuvem-privada">Ler</a><a href="https://duas-nuvens.vercel.app/documentos/item-5-nuvem-privada.pdf">PDF</a><a href="https://duas-nuvens.vercel.app/documentos/item-5-nuvem-privada-overleaf.zip">Overleaf (.zip)</a></span></li>
+      <li class="doc"><span class="n">6</span><b>Guia da nuvem privada</b><span>Passo a passo de um cluster Proxmox VE de 3 nós em laboratório.</span><span class="links"><a href="https://duas-nuvens.vercel.app/ler?doc=item-6-guia-nuvem-privada">Ler</a><a href="https://duas-nuvens.vercel.app/documentos/item-6-guia-nuvem-privada.pdf">PDF</a><a href="https://duas-nuvens.vercel.app/documentos/item-6-guia-nuvem-privada-overleaf.zip">Overleaf (.zip)</a></span></li>
+      <li class="doc"><span class="n">7</span><b>Comparativo pública x privada</b><span>Infraestrutura, custo total em 5 anos, segurança e escalabilidade.</span><span class="links"><a href="https://duas-nuvens.vercel.app/ler?doc=item-7-comparativo">Ler</a><a href="https://duas-nuvens.vercel.app/documentos/item-7-comparativo.pdf">PDF</a><a href="https://duas-nuvens.vercel.app/documentos/item-7-comparativo-overleaf.zip">Overleaf (.zip)</a></span></li>
+      <li class="doc pendente"><span class="n">8 e 9</span><b>Consolidação e entrega</b><span>Um trabalho único revisado nas normas da ABNT e a apresentação ao demandante, até 04/12.</span></li>
+    </ul>
+  </section>
+
+  <section class="secao" aria-labelledby="t-jogos">
+    <h2 id="t-jogos">Plataforma Duas Nuvens e minijogos</h2>
+    <p class="sub">Para o material chegar a quem não vai ler 40 páginas, criamos a plataforma <a href="https://duas-nuvens.vercel.app/">Duas Nuvens</a>, com o conteúdo resumido, um comparativo interativo e um minijogo para cada frente.</p>
+    <div class="jogos">
+      <a class="jogo pub" href="https://duas-nuvens.vercel.app/jogos/publica"><span class="mascote" data-mascote="nuvi"></span><span><b>A Loja que Viralizou</b><span>Com a Nuvi: cuide dos servidores de uma loja de brigadeiros de Guarulhos durante uma semana e aprenda a pagar só pelo que usa.</span></span></a>
+      <a class="jogo pri" href="https://duas-nuvens.vercel.app/jogos/privada"><span class="mascote" data-mascote="raquel"></span><span><b>Raquel Monta a Nuvem da Escola</b><span>Com a Raquel: monte o rack, empilhe as camadas, resolva cinco sustos no plantão e feche a conta do ano.</span></span></a>
+    </div>
+  </section>
+
+  <section class="secao" aria-labelledby="t-site">
+    <h2 id="t-site">Este site</h2>
+    <p class="texto">O código deste site fica no <a href="https://github.com/Gui1405/ifsp-guarulhos-duas-nuvens">GitHub</a> e está ligado à hospedagem do campus. Cada envio para a branch <code>main</code> pode ser puxado pela hospedagem, que atualiza o site sem copiar arquivo à mão. É a integração contínua que a disciplina pediu para praticar.</p>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div>
+    <p>Duas Nuvens, projeto de extensão do IFSP Campus Guarulhos, 2026.</p>
+    <p><a href="https://github.com/Gui1405/ifsp-guarulhos-duas-nuvens">Código no GitHub</a></p>
+  </div>
+</footer>
+<script src="assets/personagens/base.js"></script>
+<script src="assets/personagens/nuvi.js"></script>
+<script src="assets/personagens/raquel.js"></script>
+<script>
+  document.querySelectorAll('[data-mascote]').forEach(function (el) {
+    if (window.Personagens) el.innerHTML = window.Personagens.desenhar(el.dataset.mascote, { humor: 'feliz', tamanho: 96, decorativa: true });
+  });
+</script>
+</body>
+</html>
